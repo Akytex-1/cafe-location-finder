@@ -1,0 +1,14 @@
+@media (max-width: 576px) {
+    .jumbotron {
+        padding: 60px 15px;
+        margin-top: 20px;
+    }
+
+    .jumbotron h1 {
+        font-size: 36px;
+    }
+
+    .jumbotron p {
+        font-size: 17px;
+    }
+}
